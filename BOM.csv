@@ -1,0 +1,23 @@
+Category,Part,Order Qty,Designator / Location,Footprint,LCSC Part #,Est. Price (USD),Notes / Alternatives,Link
+PCB,"Bare PCB (322 x 156 mm, 2L 1.6mm FR4, Pack of 5)",1,kies_PCB,2L 1.6mm FR4,-,$28.20,"JLCPCB minimum order of 5 bare boards",https://cart.jlcpcb.com/quote
+Shipping,JLCPCB Global Standard Direct Shipping,1,kies_PCB,-,-,$23.77,"Shipping for 5 bare PCBs to US",https://cart.jlcpcb.com/quote
+SMD (LCSC),"MX Hot-Swap Socket CPG151101S11-16 (Pack of 100)",1,MX1..MX83 (83 used),SW_MX_HS_CPG151101S11,C41430893,$3.52,"LCSC pack of 100 (MOQ 10, 100+ break)",https://www.lcsc.com/product-detail/C41430893.html
+SMD (LCSC),"SK6812MINI-E Reverse-Mount ARGB LED (Pack of 90)",1,LED1..LED83 (83 used),LED_MX_6028R,C5149201,$5.88,"LCSC pack of 90 (83 used, 7 spares)",https://www.lcsc.com/product-detail/C5149201.html
+SMD (LCSC),"1N4148W Fast Switching Diode SOD-123 (Pack of 100)",1,D1..D83 (83 used),D_SOD-123,C81598,$1.24,"LCSC pack of 100 (83 used)",https://www.lcsc.com/product-detail/C81598.html
+SMD (LCSC),"PCA9555PW,118 I2C GPIO Expander (TSSOP-24)",1,U2,TSSOP-24_4.4x7.8mm_P0.65mm,C128392,$1.25,"LCSC single unit",https://www.lcsc.com/product-detail/C128392.html
+SMD (LCSC),"SN74AHCT1G125DBVR 3.3V->5V Buffer SOT-23-5 (Pack of 5)",1,U3 (1 used),SOT-23-5,C7484,$0.57,"LCSC pack of 5 (MOQ 5)",https://www.lcsc.com/product-detail/C7484.html
+SMD (LCSC),"100nF 0603 X7R Capacitor (Pack of 100)",1,"C1,C2,C4..C13 (12 used)",C_0603_1608Metric,C14663,$0.55,"LCSC pack of 100",https://www.lcsc.com/product-detail/C14663.html
+SMD (LCSC),"10uF 0603 X5R Capacitor (Pack of 20)",1,C3 (1 used),C_0603_1608Metric,C19702,$0.22,"LCSC pack of 20",https://www.lcsc.com/product-detail/C19702.html
+SMD (LCSC),"4.7k 0603 1% Resistor (Pack of 100)",1,"R1,R2 (2 used)",R_0603_1608Metric,C23162,$0.17,"LCSC pack of 100",https://www.lcsc.com/product-detail/C23162.html
+SMD (LCSC),"330 ohm 0603 1% Resistor (Pack of 100)",1,R3 (1 used),R_0603_1608Metric,C105881,$0.25,"LCSC pack of 100",https://www.lcsc.com/product-detail/C105881.html
+SMD (LCSC),"100uF 1206 X5R Capacitor (Pack of 10)",1,C14 (1 used),C_1206_3216Metric,C15008,$0.93,"LCSC pack of 10",https://www.lcsc.com/product-detail/C15008.html
+Shipping,LCSC Global Direct Standard Shipping,1,LCSC SMD order,-,-,$10.06,"Shipping for LCSC SMD parts to US",https://www.lcsc.com
+Shipping,LCSC Order Handling Fee,1,LCSC SMD order,-,-,$3.00,"LCSC small-order fee (waived at $15.18+ merchandise)",https://www.lcsc.com
+DIY Electronics,Seeed Studio XIAO RP2040 (Unsoldered),1,U1,Xiao_rp2040_ACH,-,$7.79,"AliExpress Choice (Free shipping)",https://www.aliexpress.com/item/3256813381183325.html
+DIY Electronics,"0.96 inch White SSD1306 I2C OLED (27x27mm, w/ 1x4 Header)",1,J1,PinHeader_1x04_P2.54mm,-,$2.83,"128x64 I2C OLED + 4-pin header (Free Choice shipping)",https://www.aliexpress.us/item/3256805954920554.html
+Keyboard Parts,"Contour 4.0 Side-Engraved PBT Keycaps (97 Keys White)",1,Keycaps (83 used),Cherry Profile,-,$8.89,"Includes 1.75u Right Shift & 1u mods (Free Choice shipping)",https://www.aliexpress.com/item/3256812263986236.html
+Keyboard Parts,"LEOBOG Reaper 5-Pin Linear Creamy Switches (Pack of 110)",1,MX1..MX83 (83 used),5-Pin MX,-,$13.50,"110-pack pre-lubed linear switches (Free Choice shipping)",https://www.aliexpress.com/item/3256812340271136.html
+Keyboard Parts,"DUROCK Stabilizer V3 PCB-Mount Screw-In (80% Kit)",1,S1..S4,PCB-Mount (STAB_MX_P),-,$16.99,"Covers 1x 6.25u + 3x 2u/2.25u stabs (Amazon Prime Free shipping)",https://www.amazon.com/dp/B0CN36LV22?th=1
+Shipping,"AliExpress Choice & Amazon Prime Shipping",1,U1 / OLED / Keycaps / Switches / Stabs,-,-,$0.00,"Free US Choice & Prime shipping on all DIY/keyboard orders",https://www.amazon.com/dp/B0CN36LV22?th=1
+Case & Hardware,"3D Printed Case, Plate, Flip Feet & On-Hand M2 Hardware",1,"cad/*.stl / H1..H6",-,-,$0.00,"Self-printed PLA/PETG case + on-hand M2 inserts/screws",https://github.com/JHPate1/KIES-75-/tree/main/cad
+Total,Total including shipping,1,-,-,-,$129.61,"Full real build total across all parts and shipping above",https://github.com/JHPate1/KIES-75-/blob/main/BOM.csv

@@ -1,0 +1,11 @@
+Quantity,Manufacture Part Number,LCSC Part Number,Description
+100,CPG151101S11-16,C41430893,"MX hot-swap socket (need 83; MOQ 10, 100+ price break)"
+90,SK6812MINI-E,C5149201,Reverse-mount ARGB LED (need 83; 7 spares)
+100,1N4148W,C81598,SOD-123 fast switching diode (need 83; MOQ 50)
+1,"PCA9555PW,118",C128392,16-bit I2C GPIO expander TSSOP-24
+5,SN74AHCT1G125DBVR,C7484,3.3V-to-5V buffer gate SOT-23-5 (need 1; MOQ 5)
+100,CC0603KRX7R9BB104,C14663,100nF 0603 decoupling cap (need 12; MOQ 100)
+20,CL10A106KP8NNNC,C19702,10uF 0603 bulk cap (need 1; MOQ 20)
+100,0603WAF4701T5E,C23162,4.7k 0603 I2C pull-up resistor (need 2; MOQ 100)
+100,RC0603FR-07330RL,C105881,"330 ohm 0603 LED data resistor (need 1; MOQ 100, in stock on LCSC)"
+10,CL31A107MQHNNNE,C15008,100uF 1206 +5V LED bulk cap (need 1; MOQ 10)

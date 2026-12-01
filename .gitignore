@@ -1,0 +1,21 @@
+# KiCad temporary & backup files
+*.lck
+~*
+*-backups/
+.history/
+_autosave-*
+*.bak
+fp-info-cache
+
+# PlatformIO / Firmware build artifacts
+firmware/.pio/
+firmware/.vscode/
+*.uf2
+*.elf
+*.bin
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
